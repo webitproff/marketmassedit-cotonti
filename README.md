@@ -6,6 +6,16 @@ Provides a convenient interface for quick viewing and mass editing of market ite
 Allows changing titles, aliases, meta tags, categories, prices, statuses, product codes, dates, and any extra fields for multiple items simultaneously.
 
 
+---
+[![Version](https://img.shields.io/badge/version-2.0.0-green.svg)](https://github.com/webitproff/marketmassedit-cotonti/releases)
+[![Cotonti Compatibility](https://img.shields.io/badge/Cotonti-1.0-orange.svg)](https://github.com/Cotonti/Cotonti)
+[![PHP](https://img.shields.io/badge/PHP-8.5-purple.svg)](https://www.php.net/releases/8_5_6.php)
+[![MySQL](https://img.shields.io/badge/MySQL-8.4-blue.svg)](https://www.mysql.com/)
+[![Bootstrap v5.3.8](https://img.shields.io/badge/Bootstrap-v5.3.8-blueviolet.svg)](https://getbootstrap.com/)
+[![License](https://img.shields.io/badge/license-BSD-blue.svg)](https://github.com/webitproff/marketmassedit-cotonti/blob/main/LICENSE)
+
+---
+
 <img width="1536" height="1024" alt="Market Mass Edit — Plugin for Cotonti mass editing product ittems for the Market module" src="https://github.com/user-attachments/assets/6518bcbe-c678-409a-bcf4-b4190d28bffa" />
 
 
